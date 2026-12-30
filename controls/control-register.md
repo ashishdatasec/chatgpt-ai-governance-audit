@@ -8,6 +8,11 @@ Snapshot checked: 14 Dec 2026. All sources are OpenAI's own public pages (compan
 | 2 | Business data is not used to train the model by default | A.7.2 Data for development and enhancement of AI system | Evidence found | OpenAI Enterprise privacy page. Covers business products including Enterprise. | 14 Dec 2026 |
 | 3 | The customer can control how long its data is kept | To be mapped | Evidence found | OpenAI Enterprise privacy page. Names ChatGPT Enterprise, Healthcare and Edu. | 14 Dec 2026 |
 | 4 | Customer data is protected with encryption | Not an ISO 42001 Annex A control. It is an information security point (ISO 27001 area). Used as supplier assurance under A.10.3. | Evidence found | OpenAI Enterprise privacy page: encryption at rest (AES-256) and in transit (TLS 1.2+). SOC 2 audit is also stated. | 14 Dec 2026 |
+| 5 | A written AI policy exists | A.2.2 AI policy | Partly found | OpenAI Usage Policies (effective 20 Nov 2026). A dated written policy exists. Internal approval is not shown. | 30 Dec 2026 |
+| 6 | Processes for responsible use are defined | A.9.2 Processes for responsible use | Partly found | Usage Policies say OpenAI monitors and enforces policies, with review processes and appeals. Process steps are not detailed. | 30 Dec 2026 |
+| 7 | The AI is used as intended | A.9.4 Intended use | Evidence found | Usage Policies ban automating high-stakes actions without human review. The list includes financial activities and credit. | 30 Dec 2026 |
+| 8 | The AI policy is reviewed and updated | A.2.4 Review of the AI policy | Evidence found | Usage Policies show an effective date and a dated changelog. A planned review schedule is not stated. | 30 Dec 2026 |
+| 9 | Users get information about the system | A.8.2 Information for users | Partly found | Usage Policies say OpenAI publishes what its systems can and cannot do. The actual documents were not reviewed. | 30 Dec 2026 |
 
 ## Notes for the bank
 - "By default" means the setting can change. Ask for the no-training promise in the contract.
