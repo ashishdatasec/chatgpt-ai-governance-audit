@@ -28,7 +28,7 @@ Where proof is missing, the grade is "No public evidence found". It is never "no
 | Step | Status |
 |---|---|
 | Scope and method | Done |
-| Control tests (target about 25) | 3 done |
+| Control tests (target about 25) | 4 done |
 | Crosswalk (ISO 42001 to other frameworks) | Not started |
 | Agentic AI control table | Not started |
 | Findings and decision memo | Not started |
