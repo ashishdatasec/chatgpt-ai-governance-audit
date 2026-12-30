@@ -28,6 +28,10 @@ Snapshot checked: 14 Dec 2026. All sources are OpenAI's own public pages (compan
 | 22 | An impact assessment process exists | A.5.2 AI system impact assessment process | Partly found | System cards report harm, jailbreak, hallucination and bias tests and external red teaming. No formal impact assessment on individuals is described. | 30 Dec 2026 |
 | 23 | Impact on individuals is assessed | A.5.4 Impact on individuals or groups | Partly found | A system card includes a fairness and bias test. Nothing specific to a bank's customers. | 30 Dec 2026 |
 | 24 | Societal impact is assessed | A.5.5 Societal impacts | Partly found | OpenAI's Model Spec post mentions AI resilience and societal disruption. No societal impact assessment document found. | 30 Dec 2026 |
+| 25 | Responsible AI is verified and validated | A.6.2.4 Verification and validation | Evidence found | System cards describe model evaluations and a Safety Advisory Group review. Business data page states independent audits including red team assessments. Cards seen are for older models. | 30 Dec 2026 |
+| 26 | Operation is monitored | A.6.2.6 Operation and monitoring | Evidence found | Business data page: 24/7 security on-call with automated alerts. Child safety post: monitoring with classifiers and expert review. | 30 Dec 2026 |
+| 27 | Technical documentation exists | A.6.2.7 Technical documentation | Partly found | System cards cover model data, training and safety evaluations. Nothing seen on the Enterprise service setup. | 30 Dec 2026 |
+| 28 | Event logs are recorded | A.6.2.8 Recording of event logs | Partly found | Business data page lists an Audit Logs API for security and compliance visibility. It sits in a list with API-only items. Confirm it covers ChatGPT Enterprise and which events are logged. | 30 Dec 2026 |
 
 ## Notes for the bank
 - The system cards checked so far are for older models (o3 and GPT-5). The card for the model the bank would actually use still needs to be checked and saved.
