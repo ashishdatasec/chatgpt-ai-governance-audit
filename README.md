@@ -29,7 +29,7 @@ Where proof is missing, the grade is "No public evidence found". It is never "no
 |---|---|
 | Scope and method | Done |
 | Control tests (26 Annex A controls plus 2 extra checks) | Done (28 rows) |
-| Crosswalk (ISO 42001 to other frameworks) | Draft done, under review |
+| Crosswalk (ISO 42001 to other frameworks) | Done |
 | Agentic AI control table | Not started |
 | Findings and decision memo | Not started |
 

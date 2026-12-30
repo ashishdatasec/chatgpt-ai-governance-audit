@@ -1,5 +1,7 @@
 # India AI Governance Crosswalk
 
+Status: reviewed theme by theme, 30 Dec 2026.
+
 A desk mapping of the 28 tested controls to NIST AI RMF, EU AI Act, DPDP Act 2023, RBI FREE-AI and the MeitY India AI Governance Guidelines. References were checked against the source documents on 30 Dec 2026.
 
 **How to read it:** each row is a theme. The first column groups the ISO/IEC 42001 Annex A controls tested. The other columns show where the same idea appears in each framework. The last column shows what the public OpenAI evidence showed.
