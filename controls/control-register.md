@@ -13,6 +13,11 @@ Snapshot checked: 14 Dec 2026. All sources are OpenAI's own public pages (compan
 | 7 | The AI is used as intended | A.9.4 Intended use | Evidence found | Usage Policies ban automating high-stakes actions without human review. The list includes financial activities and credit. | 30 Dec 2026 |
 | 8 | The AI policy is reviewed and updated | A.2.4 Review of the AI policy | Evidence found | Usage Policies show an effective date and a dated changelog. A planned review schedule is not stated. | 30 Dec 2026 |
 | 9 | Users get information about the system | A.8.2 Information for users | Partly found | Usage Policies say OpenAI publishes what its systems can and cannot do. The actual documents were not reviewed. | 30 Dec 2026 |
+| 10 | Incidents are communicated to users | A.8.4 Communication of incidents | Partly found | Business data page: 24/7 security on-call team with alerts and investigation. How customers are told is not public. | 30 Dec 2026 |
+| 11 | Information is available to interested parties | A.8.5 Information for interested parties | Partly found | OpenAI points to a Trust Portal. Its contents were not reviewed. | 30 Dec 2026 |
+| 12 | Responsibilities are allocated | A.10.2 Allocating responsibilities | Partly found | Admin controls exist. Usage Policies say rules do not replace legal duties. No clear responsibility table. | 30 Dec 2026 |
+| 13 | Supplier use is managed | A.10.3 Suppliers | Partly found | Business data page: encryption to service providers, independent audits. Supplier checks are not described. | 30 Dec 2026 |
+| 14 | Customer expectations are considered | A.10.4 Customers | Evidence found | Customers own their data, admin controls, Data Processing Addendum offered, SOC 2 Type 2 stated. | 30 Dec 2026 |
 
 ## Notes for the bank
 - "By default" means the setting can change. Ask for the no-training promise in the contract.
