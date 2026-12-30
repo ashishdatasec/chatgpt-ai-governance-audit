@@ -11,7 +11,7 @@ Snapshot checked: 14 Dec 2026. All sources are OpenAI's own public pages (compan
 
 ## Notes for the bank
 - "By default" means the setting can change. Ask for the no-training promise in the contract.
-- The retention page does not list the exact options. Ask for them in writing before rollout.
-- The SOC 2 report itself is not on the page. The page points to OpenAI's Trust Portal. Ask for the report. The Enterprise line says "SOC 2 audit" without the type. Only the Business FAQ says "Type 2".
+- The live page says workspace admins control retention, and deleted conversations are removed within 30 days unless the law requires otherwise (found in the FAQ, checked 30 Dec 2026). Ask for the full retention options in writing before rollout.
+- The SOC 2 report itself is not on the page. The page points to OpenAI's Trust Portal. Ask for the report. The main commitments line says "SOC 2 audit". The FAQ on the live page says Enterprise, Edu and Healthcare completed a SOC 2 Type 2 audit (checked 30 Dec 2026).
 - The Business data page says OpenAI "aligns" with CSA STAR, SOC 2 Type 2 and ISO 27001, 27017, 27018 and 27701. "Aligns" is weaker than "certified". Ask for the certificates.
 - These checks show that a feature or promise exists. They do not show how well it works in practice.

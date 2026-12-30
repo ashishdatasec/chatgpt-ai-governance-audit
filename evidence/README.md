@@ -9,3 +9,6 @@ Source PDFs are kept on the author's computer, with the download date in each fi
 - OpenAI Enterprise privacy: https://openai.com/enterprise-privacy/
 - OpenAI Report Content form: https://openai.com/form/report-content/
 - NIST AI RMF 1.0: https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf
+
+## Evidence tip
+Many OpenAI pages hide FAQ answers inside folded boxes. A PDF saved without opening them does not contain the answers. Open every box first, then save the page as a PDF.
