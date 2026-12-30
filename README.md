@@ -30,8 +30,8 @@ Where proof is missing, the grade is "No public evidence found". It is never "no
 | Scope and method | Done |
 | Control tests (26 Annex A controls plus 2 extra checks) | Done (28 rows) |
 | Crosswalk (ISO 42001 to other frameworks) | Done |
-| Agentic AI control table | Draft done, under review |
-| Findings and decision memo | Not started |
+| Agentic AI control table | Done |
+| Findings and decision memo | Draft done, under review |
 
 ## Controls tested so far (snapshot checked 14 Dec 2026)
 See [controls/control-register.md](controls/control-register.md).
@@ -41,6 +41,8 @@ See [controls/control-register.md](controls/control-register.md).
 - `controls/`: control register with grades, and the test plan
 - `crosswalk/`: India AI Governance Crosswalk
 - `agentic/`: agentic AI control matrix (8 controls)
+- `findings/`: audit findings
+- `decision/`: decision memo (approve with conditions)
 - `evidence/`: notes and links only. Source PDFs stay on the author's computer and are not uploaded (ISO 42001 is a paid standard).
 
 ## Author
