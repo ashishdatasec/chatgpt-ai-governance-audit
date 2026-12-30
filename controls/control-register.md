@@ -23,8 +23,14 @@ Snapshot checked: 14 Dec 2026. All sources are OpenAI's own public pages (compan
 | 17 | Data resources are documented | A.4.3 Data resources | Partly found | Same general source statement as A.7.3. | 30 Dec 2026 |
 | 18 | Computing resources are documented | A.4.5 System and computing resources | Evidence found | Business data page lists data residency at rest, including India, for eligible Enterprise customers. In-region GPU processing is offered in the U.S. or Europe only. | 30 Dec 2026 |
 | 19 | AI roles and responsibilities are defined | A.3.2 AI roles and responsibilities | Partly found | OpenAI names a Child Safety Team, in-house experts and a security on-call team. No public view of overall accountability. | 30 Dec 2026 |
+| 20 | Objectives for responsible development exist | A.6.1.2 Objectives for responsible development | Evidence found | OpenAI publishes its Model Spec, a public framework for model behavior. | 30 Dec 2026 |
+| 21 | Responsible development processes exist | A.6.1.3 Processes for responsible development | Partly found | System cards describe a Preparedness Framework with a Safety Advisory Group. They cover specific models, not the whole Enterprise service. | 30 Dec 2026 |
+| 22 | An impact assessment process exists | A.5.2 AI system impact assessment process | Partly found | System cards report harm, jailbreak, hallucination and bias tests and external red teaming. No formal impact assessment on individuals is described. | 30 Dec 2026 |
+| 23 | Impact on individuals is assessed | A.5.4 Impact on individuals or groups | Partly found | A system card includes a fairness and bias test. Nothing specific to a bank's customers. | 30 Dec 2026 |
+| 24 | Societal impact is assessed | A.5.5 Societal impacts | Partly found | OpenAI's Model Spec post mentions AI resilience and societal disruption. No societal impact assessment document found. | 30 Dec 2026 |
 
 ## Notes for the bank
+- The system cards checked so far are for older models (o3 and GPT-5). The card for the model the bank would actually use still needs to be checked and saved.
 - Data residency: storage at rest can be in India for eligible Enterprise customers, but in-region processing is offered only in the U.S. or Europe. The bank's compliance team should check this against RBI and DPDP rules.
 - "By default" means the setting can change. Ask for the no-training promise in the contract.
 - The live page says workspace admins control retention, and deleted conversations are removed within 30 days unless the law requires otherwise (found in the FAQ, checked 30 Dec 2026). Ask for the full retention options in writing before rollout.
