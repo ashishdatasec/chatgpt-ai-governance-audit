@@ -8,6 +8,8 @@ Source PDFs are kept on the author's computer, with the download date in each fi
 - OpenAI Usage Policies: https://openai.com/policies/usage-policies/
 - OpenAI Enterprise privacy: https://openai.com/enterprise-privacy/
 - OpenAI Report Content form: https://openai.com/form/report-content/
+- OpenAI Business data page: https://openai.com/index/business-data/
+- OpenAI child safety post: https://openai.com/index/combating-online-child-sexual-exploitation-abuse/
 - NIST AI RMF 1.0: https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf
 
 ## Evidence tip

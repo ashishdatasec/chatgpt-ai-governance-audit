@@ -18,8 +18,14 @@ Snapshot checked: 14 Dec 2026. All sources are OpenAI's own public pages (compan
 | 12 | Responsibilities are allocated | A.10.2 Allocating responsibilities | Partly found | Admin controls exist. Usage Policies say rules do not replace legal duties. No clear responsibility table. | 30 Dec 2026 |
 | 13 | Supplier use is managed | A.10.3 Suppliers | Partly found | Business data page: encryption to service providers, independent audits. Supplier checks are not described. | 30 Dec 2026 |
 | 14 | Customer expectations are considered | A.10.4 Customers | Evidence found | Customers own their data, admin controls, Data Processing Addendum offered, SOC 2 Type 2 stated. | 30 Dec 2026 |
+| 15 | Data acquisition is documented | A.7.3 Acquisition of data | Partly found | Business data page names training sources only in general terms: public internet, partnerships, researcher-provided data. | 30 Dec 2026 |
+| 16 | Data provenance is recorded | A.7.5 Data provenance | No public evidence | No public description of how training data origins are recorded. | 30 Dec 2026 |
+| 17 | Data resources are documented | A.4.3 Data resources | Partly found | Same general source statement as A.7.3. | 30 Dec 2026 |
+| 18 | Computing resources are documented | A.4.5 System and computing resources | Evidence found | Business data page lists data residency at rest, including India, for eligible Enterprise customers. In-region GPU processing is offered in the U.S. or Europe only. | 30 Dec 2026 |
+| 19 | AI roles and responsibilities are defined | A.3.2 AI roles and responsibilities | Partly found | OpenAI names a Child Safety Team, in-house experts and a security on-call team. No public view of overall accountability. | 30 Dec 2026 |
 
 ## Notes for the bank
+- Data residency: storage at rest can be in India for eligible Enterprise customers, but in-region processing is offered only in the U.S. or Europe. The bank's compliance team should check this against RBI and DPDP rules.
 - "By default" means the setting can change. Ask for the no-training promise in the contract.
 - The live page says workspace admins control retention, and deleted conversations are removed within 30 days unless the law requires otherwise (found in the FAQ, checked 30 Dec 2026). Ask for the full retention options in writing before rollout.
 - The SOC 2 report itself is not on the page. The page points to OpenAI's Trust Portal. Ask for the report. The main commitments line says "SOC 2 audit". The FAQ on the live page says Enterprise, Edu and Healthcare completed a SOC 2 Type 2 audit (checked 30 Dec 2026).
